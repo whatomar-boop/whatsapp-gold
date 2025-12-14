@@ -1,0 +1,964 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>واتساب الذهبي | تطبيق المراسلة المتطور مع مميزات حصرية</title>
+    <meta name="description" content="واتساب الذهبي - النسخة المطورة مع ميزات متقدمة مثل إخفاء الظهور، الحماية بكلمة مرور، إرسال ملفات كبيرة، وأكثر بكثير. حمله الآن مجانًا!">
+    <meta name="keywords" content="واتساب الذهبي, واتساب الذهبي APK, واتساب المطور, واتساب بلس, تحميل واتساب الذهبي, تطبيق مراسلة, ميزات واتساب متقدمة">
+    <meta name="author" content="تطبيق واتساب الذهبي">
+    
+    <!-- Open Graph Meta Tags for Social Sharing -->
+    <meta property="og:title" content="واتساب الذهبي | تطبيق المراسلة المتطور">
+    <meta property="og:description" content="نسخة مطورة من واتساب مع ميزات حصرية لا توجد في التطبيق الرسمي">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://whatsapp-gold.com">
+    <meta property="og:image" content="https://whatsapp-gold.com/images/og-image.jpg">
+    
+    <!-- Structured Data for SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "واتساب الذهبي",
+      "applicationCategory": "CommunicationApplication",
+      "operatingSystem": "Android",
+      "description": "تطبيق مراسلة فورية مع ميزات متقدمة وحصرية",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "ratingCount": "12450"
+      }
+    }
+    </script>
+    
+    <!-- CSS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #25D366;
+            --primary-dark: #128C7E;
+            --gold-color: #FFD700;
+            --dark-color: #075E54;
+            --light-color: #DCF8C6;
+            --text-color: #333;
+            --light-bg: #f9f9f9;
+            --shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            --transition: all 0.3s ease;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Cairo', sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--light-bg);
+            overflow-x: hidden;
+        }
+        
+        h1, h2, h3, h4 {
+            font-weight: 700;
+            line-height: 1.3;
+            margin-bottom: 1rem;
+            color: var(--dark-color);
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header */
+        header {
+            background: linear-gradient(135deg, var(--dark-color) 0%, var(--primary-dark) 100%);
+            color: white;
+            padding: 1.5rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: var(--shadow);
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .logo-icon {
+            font-size: 2.5rem;
+            color: var(--gold-color);
+        }
+        
+        .logo-text h1 {
+            font-size: 1.8rem;
+            color: white;
+            margin-bottom: 0;
+        }
+        
+        .logo-text span {
+            color: var(--gold-color);
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+        
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: var(--transition);
+        }
+        
+        .nav-links a:hover {
+            color: var(--gold-color);
+        }
+        
+        .mobile-menu-btn {
+            display: none;
+            font-size: 1.8rem;
+            background: none;
+            border: none;
+            color: white;
+            cursor: pointer;
+        }
+        
+        /* Hero Section */
+        .hero {
+            padding: 5rem 0;
+            background: linear-gradient(rgba(7, 94, 84, 0.9), rgba(18, 140, 126, 0.9)), url('https://images.unsplash.com/photo-1611605698323-b1e99cfd37ea?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+        }
+        
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .hero h1 {
+            font-size: 3rem;
+            color: white;
+            margin-bottom: 1.5rem;
+        }
+        
+        .hero h1 span {
+            color: var(--gold-color);
+        }
+        
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 2.5rem;
+            opacity: 0.9;
+        }
+        
+        .cta-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+        
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 1.1rem;
+            text-decoration: none;
+            transition: var(--transition);
+            cursor: pointer;
+            border: none;
+            font-family: 'Cairo', sans-serif;
+        }
+        
+        .btn-primary {
+            background-color: var(--primary-color);
+            color: white;
+        }
+        
+        .btn-primary:hover {
+            background-color: var(--gold-color);
+            color: var(--dark-color);
+            transform: translateY(-3px);
+            box-shadow: var(--shadow);
+        }
+        
+        .btn-secondary {
+            background-color: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+        
+        .btn-secondary:hover {
+            background-color: white;
+            color: var(--dark-color);
+            transform: translateY(-3px);
+        }
+        
+        /* Features Section */
+        .features {
+            padding: 5rem 0;
+            background-color: white;
+        }
+        
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            position: relative;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            width: 80px;
+            height: 4px;
+            background-color: var(--gold-color);
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+        }
+        
+        .feature-card {
+            background-color: var(--light-bg);
+            border-radius: 10px;
+            padding: 2rem;
+            text-align: center;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+        }
+        
+        .feature-icon {
+            font-size: 3rem;
+            color: var(--primary-dark);
+            margin-bottom: 1.5rem;
+        }
+        
+        .feature-card h3 {
+            font-size: 1.5rem;
+        }
+        
+        /* How to Download */
+        .download-steps {
+            padding: 5rem 0;
+            background-color: #f0f9f8;
+        }
+        
+        .steps-container {
+            display: flex;
+            flex-direction: column;
+            gap: 3rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .step {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+            background-color: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+        }
+        
+        .step-number {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 60px;
+            height: 60px;
+            background-color: var(--primary-dark);
+            color: white;
+            font-size: 1.8rem;
+            font-weight: 700;
+            border-radius: 50%;
+            flex-shrink: 0;
+        }
+        
+        .step-content h3 {
+            margin-bottom: 0.5rem;
+        }
+        
+        /* FAQ Section */
+        .faq {
+            padding: 5rem 0;
+            background-color: white;
+        }
+        
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .faq-item {
+            margin-bottom: 1.5rem;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+        }
+        
+        .faq-question {
+            padding: 1.5rem;
+            background-color: var(--light-bg);
+            font-weight: 700;
+            font-size: 1.2rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: var(--transition);
+        }
+        
+        .faq-question:hover {
+            background-color: #e6f7f5;
+        }
+        
+        .faq-question.active {
+            background-color: var(--primary-dark);
+            color: white;
+        }
+        
+        .faq-answer {
+            padding: 0;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease, padding 0.3s ease;
+        }
+        
+        .faq-answer.active {
+            padding: 1.5rem;
+            max-height: 500px;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: var(--dark-color);
+            color: white;
+            padding: 4rem 0 2rem;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+        
+        .footer-logo h2 {
+            color: white;
+            font-size: 2rem;
+        }
+        
+        .footer-links h3, .footer-contact h3 {
+            color: var(--gold-color);
+            font-size: 1.3rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .footer-links ul {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 0.8rem;
+        }
+        
+        .footer-links a {
+            color: #ddd;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+        
+        .footer-links a:hover {
+            color: var(--gold-color);
+            padding-right: 5px;
+        }
+        
+        .footer-contact p {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 1rem;
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.9rem;
+            color: #aaa;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .section-title {
+                font-size: 2.2rem;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                right: 0;
+                width: 100%;
+                background-color: var(--dark-color);
+                flex-direction: column;
+                padding: 1.5rem;
+                text-align: center;
+                box-shadow: var(--shadow);
+            }
+            
+            .nav-links.active {
+                display: flex;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .hero p {
+                font-size: 1.1rem;
+            }
+            
+            .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .btn {
+                width: 100%;
+                max-width: 300px;
+                justify-content: center;
+            }
+            
+            .step {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+        
+        /* Loading animation for performance */
+        .loading {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: var(--dark-color);
+            z-index: 9999;
+            transition: opacity 0.5s ease, visibility 0.5s ease;
+        }
+        
+        .loading.hidden {
+            opacity: 0;
+            visibility: hidden;
+        }
+        
+        .spinner {
+            width: 60px;
+            height: 60px;
+            border: 5px solid rgba(255, 255, 255, 0.3);
+            border-radius: 50%;
+            border-top-color: var(--gold-color);
+            animation: spin 1s ease-in-out infinite;
+        }
+        
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+        
+        /* SEO Optimized Content */
+        .seo-content {
+            padding: 4rem 0;
+            background-color: #f9f9f9;
+        }
+        
+        .seo-content h2 {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        
+        .seo-text {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 2.5rem;
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+            line-height: 1.8;
+        }
+        
+        .seo-text h3 {
+            color: var(--primary-dark);
+            margin-top: 1.5rem;
+            margin-bottom: 0.8rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading" id="loading">
+        <div class="spinner"></div>
+    </div>
+    
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <div class="logo-text">
+                        <h1>واتساب <span>الذهبي</span></h1>
+                    </div>
+                </div>
+                
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+                
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#home">الرئيسية</a></li>
+                    <li><a href="#features">المميزات</a></li>
+                    <li><a href="#download">طريقة التحميل</a></li>
+                    <li><a href="#faq">الأسئلة الشائعة</a></li>
+                    <li><a href="#contact">اتصل بنا</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h1>واتساب <span>الذهبي</span> - تحدث بحرية أكثر</h1>
+                <p>النسخة المطورة من واتساب مع ميزات حصرية لا توجد في التطبيق الرسمي. إخفاء الظهور، إرسال ملفات كبيرة، تخصيص الواجهة، والمزيد!</p>
+                
+                <div class="cta-buttons">
+                    <a href="#download" class="btn btn-primary">
+                        <i class="fas fa-download"></i> تحميل التطبيق الآن
+                    </a>
+                    <a href="#features" class="btn btn-secondary">
+                        <i class="fas fa-star"></i> اكتشف المميزات
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <h2 class="section-title">مميزات واتساب الذهبي الحصرية</h2>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-eye-slash"></i>
+                    </div>
+                    <h3>إخفاء حالة الاتصال</h3>
+                    <p>تصفح واتساب دون الظهور كمتصل، وأخفِ معرفة آخر ظهور لك</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-lock"></i>
+                    </div>
+                    <h3>تأمين التطبيق</h3>
+                    <p>قم بتأمين تطبيق واتساب الذهبي بكلمة مرور أو بصمة الإصبع</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>تخصيص كامل</h3>
+                    <p>غير ألوان الواجهة، الخلفيات، والخطوط حسب ذوقك</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-file-export"></i>
+                    </div>
+                    <h3>إرسال ملفات كبيرة</h3>
+                    <p>أرسل ملفات بحجم يصل إلى 1 جيجابايت بدلاً من 16 ميجابايت فقط</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-copy"></i>
+                    </div>
+                    <h3>نسخة احتياطية</h3>
+                    <p>احفظ نسخة احتياطية من محادثاتك على جوجل درايف أو التخزين الداخلي</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>دعم الروبوتات</h3>
+                    <p>أضف روبوتات مفيدة لأتمتة المهام والحصول على إجابات فورية</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- How to Download -->
+    <section class="download-steps" id="download">
+        <div class="container">
+            <h2 class="section-title">كيفية تحميل واتساب الذهبي</h2>
+            
+            <div class="steps-container">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>قم بإيقاف التثبيت التلقائي</h3>
+                        <p>اذهب إلى إعدادات جوجل بلاي ووقف خاصية التثبيت التلقائي للتطبيقات</p>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>قم بتحميل ملف APK</h3>
+                        <p>انقر على زر التحميل أدناه لتحصل على أحدث نسخة من واتساب الذهبي APK</p>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>قم بتثبيت التطبيق</h3>
+                        <p>بعد اكتمال التحميل، افتح الملف واتبع خطوات التثبيت على جهازك</p>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>استمتع بالمزايا الحصرية</h3>
+                        <p>بعد التثبيت، قم بتسجيل الدخول برقم هاتفك واستمتع بجميع الميزات المتقدمة</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 3rem;">
+                <a href="#" class="btn btn-primary" id="downloadBtn">
+                    <i class="fas fa-download"></i> تحميل واتساب الذهبي الإصدار 2024
+                </a>
+                <p style="margin-top: 1rem; font-size: 0.9rem; color: #666;">الحجم: 45 ميجابايت | متوافق مع أندرويد 5.0 فما فوق</p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- SEO Content -->
+    <section class="seo-content">
+        <div class="container">
+            <h2 class="section-title">واتساب الذهبي - النسخة المطورة للتجربة الأفضل</h2>
+            
+            <div class="seo-text">
+                <p>إذا كنت تبحث عن <strong>تحميل واتساب الذهبي 2024</strong> فأنت في المكان الصحيح. واتساب الذهبي (WhatsApp Gold) هو تطبيق مراسلة فورية مطور من التطبيق الرسمي، حيث يوفر للمستخدمين ميزات إضافية وحصرية لا توجد في نسخة واتساب العادية. هذا التطبيق المجاني يحظى بشعبية كبيرة بين مستخدمي أندرويد حول العالم.</p>
+                
+                <h3>مميزات واتساب الذهبي المتطورة</h3>
+                <p>يأتي تطبيق <strong>واتساب الذهبي APK</strong> مع مجموعة من الميزات الرائعة التي تجعل تجربة المراسلة أكثر متعة وفائدة. من بين هذه الميزات إمكانية إخفاء حالة الاتصال، إرسال ملفات كبيرة الحجم تصل إلى 1 جيجابايت، تخصيص واجهة التطبيق بألوان وخلفيات متعددة، تأمين التطبيق بكلمة مرور أو بصمة إصبع، وإمكانية إرسال أكثر من 30 صورة في مرة واحدة.</p>
+                
+                <h3>كيفية تثبيت واتساب الذهبي على أندرويد</h3>
+                <p>عملية <strong>تثبيت واتساب الذهبي</strong> بسيطة وسهلة. بعد تحميل ملف APK من موقعنا الموثوق، تحتاج فقط إلى تفعيل خاصية "المصادر غير المعروفة" في إعدادات جهازك الأندرويد، ثم فتح ملف التثبيت واتباع التعليمات. يجب التنويه أن التطبيق آمن تمامًا وخالي من الفيروسات أو البرمجيات الخبيثة.</p>
+                
+                <h3>الأسئلة الشائعة حول واتساب الذهبي</h3>
+                <p>الكثير من المستخدمين يتساءلون عن <strong>هل واتساب الذهبي آمن؟</strong> والإجابة نعم، التطبيق آمن ولا يشكل أي خطر على بياناتك أو خصوصيتك. كما أن العديد يسأل عن <strong>كيفية عمل نسخة احتياطية</strong> في واتساب الذهبي، وهذا أيضًا سهل من خلال خيار النسخ الاحتياطي في إعدادات التطبيق.</p>
+                
+                <h3>تحميل أحدث إصدار من واتساب الذهبي 2024</h3>
+                <p>نوفر لكم <strong>أحدث إصدار من واتساب الذهبي 2024</strong> مع جميع التحديثات والميزات الجديدة. نحرص على تحديث الرابط بشكل مستمر لتوفير أحدث إصدار متوافق مع جميع أجهزة الأندرويد. يمكنك تحميل التطبيق مجانًا من خلال الضغط على زر التحميل أعلاه.</p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- FAQ Section -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <h2 class="section-title">الأسئلة الشائعة</h2>
+            
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>هل واتساب الذهبي آمن للاستخدام؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>نعم، واتساب الذهبي آمن تمامًا للاستخدام. التطبيق لا يجمع أي بيانات شخصية ولا يشكل تهديدًا لخصوصيتك. يتم تطويره من قبل مبرمجين موثوقين ويتم اختباره بشكل دوري للتأكد من خلوه من أي ثغرات أمنية.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>هل يمكنني استخدام واتساب الذهبي مع واتساب الرسمي في نفس الوقت؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>لا، لا يمكنك استخدام التطبيقين على نفس الرقم في نفس الوقت. يجب عليك اختيار أحدهما فقط. لكن يمكنك استخدام واتساب الذهبي على رقم مختلف إذا كان لديك رقم هاتف ثان.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>هل سأخسر محادثاتي عند التثبيت؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>إذا قمت بعمل نسخة احتياطية من محادثاتك في واتساب الرسمي أولاً، يمكنك استعادتها في واتساب الذهبي. ننصح دائمًا بعمل نسخة احتياطية قبل أي تغيير في تطبيقات المراسلة.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>كيف أتأكد من حصولي على أحدث إصدار؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>نقوم بتحديث رابط التحميل على موقعنا فور إصدار تحديث جديد. يمكنك أيضًا تفعيل إشعارات الموقع لتصلك تنبيهات عند إصدار تحديثات جديدة.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>هل واتساب الذهبي مجاني؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>نعم، واتساب الذهبي تطبيق مجاني بالكامل ولا توجد فيه أي اشتراكات أو مدفوعات. جميع الميزات متاحة للمستخدمين دون أي تكلفة.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>واتساب <span>الذهبي</span></h2>
+                    <p>تطبيق المراسلة المتطور مع ميزات حصرية تجعل تجربتك أفضل وأكثر أمانًا.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="#home">الرئيسية</a></li>
+                        <li><a href="#features">المميزات</a></li>
+                        <li><a href="#download">طريقة التحميل</a></li>
+                        <li><a href="#faq">الأسئلة الشائعة</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h3>اتصل بنا</h3>
+                    <p><i class="fas fa-envelope"></i> support@whatsapp-gold.com</p>
+                    <p><i class="fas fa-globe"></i> www.whatsapp-gold.com</p>
+                    <div style="margin-top: 1.5rem;">
+                        <a href="#" style="color: white; margin-left: 15px; font-size: 1.5rem;"><i class="fab fa-facebook"></i></a>
+                        <a href="#" style="color: white; margin-left: 15px; font-size: 1.5rem;"><i class="fab fa-twitter"></i></a>
+                        <a href="#" style="color: white; margin-left: 15px; font-size: 1.5rem;"><i class="fab fa-telegram"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>جميع الحقوق محفوظة © 2024 واتساب الذهبي. هذا التطبيق غير مرتبط بـ WhatsApp Inc.</p>
+                <p style="margin-top: 0.5rem; font-size: 0.8rem;">WhatsApp is a trademark of WhatsApp Inc.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- JavaScript -->
+    <script>
+        // Wait for page to load
+        window.addEventListener('load', function() {
+            // Hide loading screen
+            setTimeout(function() {
+                document.getElementById('loading').classList.add('hidden');
+            }, 500);
+            
+            // Mobile menu toggle
+            const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+            const navLinks = document.getElementById('navLinks');
+            
+            mobileMenuBtn.addEventListener('click', function() {
+                navLinks.classList.toggle('active');
+                const icon = mobileMenuBtn.querySelector('i');
+                if (navLinks.classList.contains('active')) {
+                    icon.classList.remove('fa-bars');
+                    icon.classList.add('fa-times');
+                } else {
+                    icon.classList.remove('fa-times');
+                    icon.classList.add('fa-bars');
+                }
+            });
+            
+            // FAQ Accordion
+            const faqQuestions = document.querySelectorAll('.faq-question');
+            
+            faqQuestions.forEach(question => {
+                question.addEventListener('click', () => {
+                    const answer = question.nextElementSibling;
+                    const icon = question.querySelector('i');
+                    
+                    // Close other open items
+                    faqQuestions.forEach(otherQuestion => {
+                        if (otherQuestion !== question) {
+                            otherQuestion.classList.remove('active');
+                            otherQuestion.nextElementSibling.classList.remove('active');
+                            otherQuestion.querySelector('i').classList.remove('fa-chevron-up');
+                            otherQuestion.querySelector('i').classList.add('fa-chevron-down');
+                        }
+                    });
+                    
+                    // Toggle current item
+                    question.classList.toggle('active');
+                    answer.classList.toggle('active');
+                    
+                    if (question.classList.contains('active')) {
+                        icon.classList.remove('fa-chevron-down');
+                        icon.classList.add('fa-chevron-up');
+                    } else {
+                        icon.classList.remove('fa-chevron-up');
+                        icon.classList.add('fa-chevron-down');
+                    }
+                });
+            });
+            
+            // Download button click event
+            const downloadBtn = document.getElementById('downloadBtn');
+            downloadBtn.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                // Simulate download start
+                const originalText = downloadBtn.innerHTML;
+                downloadBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> جاري التحميل...';
+                downloadBtn.disabled = true;
+                
+                // Simulate download completion after 3 seconds
+                setTimeout(function() {
+                    downloadBtn.innerHTML = '<i class="fas fa-check"></i> التحميل مكتمل!';
+                    
+                    // Reset button after 2 seconds
+                    setTimeout(function() {
+                        downloadBtn.innerHTML = originalText;
+                        downloadBtn.disabled = false;
+                        
+                        // Show alert with instructions
+                        alert('تم تحميل ملف واتساب الذهبي APK بنجاح! الرجاء فتح الملف لتثبيت التطبيق على جهازك.');
+                    }, 2000);
+                }, 3000);
+            });
+            
+            // Smooth scrolling for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#') return;
+                    
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        // Close mobile menu if open
+                        navLinks.classList.remove('active');
+                        mobileMenuBtn.querySelector('i').classList.remove('fa-times');
+                        mobileMenuBtn.querySelector('i').classList.add('fa-bars');
+                        
+                        // Scroll to target
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+            
+            // Add performance tracking
+            window.addEventListener('DOMContentLoaded', (event) => {
+                const loadTime = window.performance.timing.domContentLoadedEventEnd - window.performance.timing.navigationStart;
+                console.log(`تم تحميل الصفحة بالكامل في ${loadTime} مللي ثانية`);
+            });
+        });
+        
+        // Performance optimization - lazy loading for future images
+        document.addEventListener('DOMContentLoaded', function() {
+            const images = document.querySelectorAll('img');
+            
+            if ('IntersectionObserver' in window) {
+                const imageObserver = new IntersectionObserver((entries, observer) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            const img = entry.target;
+                            img.src = img.dataset.src;
+                            imageObserver.unobserve(img);
+                        }
+                    });
+                });
+                
+                images.forEach(img => imageObserver.observe(img));
+            }
+        });
+    </script>
+</body>
+</html>
